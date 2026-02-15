@@ -1,32 +1,89 @@
-# Python
+# ============================================
+# Python (based on github/gitignore/Python.gitignore)
+# ============================================
+
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
+*$py.class
 *.so
+
+# Distribution / packaging
 .Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environments
 venv/
 ENV/
-*.egg-info/
+env/
+.venv/
 
-# Environment
+# ============================================
+# Environment / Secrets
+# ============================================
 .env
 .env.local
+.env.*.local
 
-# Testing
+# ============================================
+# Testing / Coverage
+# ============================================
 .coverage
+.coverage.*
 htmlcov/
 .pytest_cache/
+.tox/
+.nox/
 
-# IDE
+# ============================================
+# Linting / Type checking
+# ============================================
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# ============================================
+# IDE / Editor
+# ============================================
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
-# OS
+# ============================================
+# OS generated
+# ============================================
 .DS_Store
+.DS_Store?
 Thumbs.db
+ehthumbs.db
+Desktop.ini
 
-# Build
-dist/
-build/
+# ============================================
+# AI / Agent workspace internals
+# (rules, workflows, templates — not for repo)
+# ============================================
+.agent/
+.gemini/
 
-# Logs
+# ============================================
+# Build artifacts / Logs
+# ============================================
 *.log
+test_results.txt
